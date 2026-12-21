@@ -1,0 +1,5 @@
+# Original style bible
+
+Use crisp flat shapes, consistent 2–4px relative outlines, rounded silhouettes, layered landscapes, paper-like soft shadows, restrained motion blur, warm cream backgrounds, indigo/teal/orange accents with high contrast. Characters have simple expressive faces; avoid copying a named creator's distinctive assets. Theme palette can vary but retain design consistency. Use 2D shapes, vector maps, timeline lines, paths, icon grids, and animated quantitative charts only with evidence. Each scene uses purposeful motion: object travel, squash/stretch, parallax, animated arrows, cutaway, comparison or map route change. Avoid chaotic motion, photoreal imagery, generated text artifacts, fake flags/maps and unreadable chart labels.
+
+Shot plan fields: scene ID, seconds, voiceover, on-screen text, foreground/midground/background layers, entry/action/exit keyframes, camera, transition, SFX, source claim IDs. Captions and source labels live in safe zones. Design visual metaphors as hypothetical, not documentary footage. Use no intro logo longer than 0.5s, no black bars, no watermarks unless explicitly required.

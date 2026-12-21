@@ -1,0 +1,21 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "what-if-studio",
+  "version": "1.0.0",
+  "description": "Research-grounded 2D educational What If YouTube Shorts production workflow.",
+  "author": {
+    "name": "Personal Studio"
+  },
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "What If? 2D Animation Studio",
+        "shortDescription": "Fact-checked animated Shorts",
+        "longDescription": "Research, fact-check, script and direct original vertical 2D educational What If Shorts. Produce finished video when authorized rendering and audio tools are available, otherwise deliver a timed production kit.",
+        "developerName": "Personal Studio",
+        "category": "Productivity",
+        "defaultPrompt": "Create a fact-checked Hindi 2D animated YouTube Short under 90 seconds: What if nobody ever invented vehicles?"
+      }
+    }
+  }
+}
